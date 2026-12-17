@@ -2,16 +2,16 @@
 
 ## Olá, meu nome é Nicolly!! 
 
-## 🐇 Sobre mim!
+## Sobre mim!
 <ul>
-  <li>Tenho 16 anos</li>
+  <li>Tenho 18 anos</li>
   <li>Estou no 2º ano do Ensino Médio Técnico</li>
   <li>Curso Desenvolvimento de Sistemas</li>
   <li>Tenho interesse por programação e criação de interfaces</li>
   <li>Realizei a criação de um wireframe do EcoVision</li>
 </ul>
 
-## 🐇 Contatos
+##  Contatos
 <ul>
  <li>Email: rochamaralnicolly@gmail.com</li>
 </ul>
