@@ -4,11 +4,12 @@
 
 ## Sobre mim!
 <ul>
-  <li>Tenho 18 anos</li>
-  <li>Estou no 2º ano do Ensino Médio Técnico</li>
-  <li>Curso Desenvolvimento de Sistemas</li>
-  <li>Tenho interesse por programação e criação de interfaces</li>
-  <li>Realizei a criação de um wireframe do EcoVision</li>
+  <li>Concluí o Ensino Médio Técnico em Desenvolvimento de Sistemas</li>
+  <li>Tenho conhecimentos em lógica de programação, Python, HTML, JavaScript e Node.js.</li>
+  <li>Tenho interesse em desenvolvimento de software, programação e criação de interfaces.</li>
+  <li>Participei do desenvolvimento da plataforma O Encontrei!, projeto acadêmico de achados e perdidos.</li>
+  <li>Tenho conhecimentos em Git, GitHub, Vercel e Visual Studio Code.</li>
+  <li>Busco constantemente aprender novas tecnologias e aprimorar minhas habilidades.</li>
 </ul>
 
 ##  Contatos
